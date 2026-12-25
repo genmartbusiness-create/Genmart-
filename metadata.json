@@ -1,0 +1,6 @@
+{
+  "name": "GENMART",
+  "description": "India's Pharmaceutical B2B Connection Network connecting manufacturers, PCD companies, wholesalers, and retail chemists.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
